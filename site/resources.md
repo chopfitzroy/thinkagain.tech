@@ -12,6 +12,7 @@ List of resources grouped by type. This is not by any means a definitive list ju
 - [The decoherence trap](https://maevyn.codes/decoherence)
 - [Software is breaking down at a systemic level](https://www.breck-mckye.com/blog/2026/11/software-is-breaking-down-at-a-systemic-level/)
 - [Agentic coding is a trap](https://larsfaye.com/articles/agentic-coding-is-a-trap)
+- [The Big List of Slop](https://ohadravid.github.io/posts/2026-11-list-of-slop/)
 
 ### Videos
 
